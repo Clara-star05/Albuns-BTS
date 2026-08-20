@@ -1,0 +1,26 @@
+{
+    "name": "BTS",
+    "album": "Love YourSelf",
+    "style": "K-POP",
+    "price": "R$ 829,90",
+    "image": " <img src='img/image.png' width =  '1000px'>",
+    
+    "name2": "BTS",
+    "album2": "BE(2020)",
+    "style2": "K-POP",
+    "price2": "R$ 304,00",
+    "image2": " <img src='img/BE.avif'  width =  '300px'>",
+
+    "name3": "BTS",
+    "album3": "Wings (2016)",
+    "style3": "K-POP",
+    "price3": "R$ 219,90",
+    "image3": " <img src='img/Wings.jpg'width =  '300px'>",
+
+    "name4": "BTS",
+    "album4": "Dark & Wild (2014)",
+    "style4": "K-POP",
+    "price4": "R$ 283,63",
+    "image4": "  <img src= 'img/BTS_-_Dark_&_Wild.jpg'width =  '300px'>"
+}
+
